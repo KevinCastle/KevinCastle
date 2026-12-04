@@ -1,6 +1,6 @@
 # Hi, I'm Kevin 👋
  
-**Frontend Architect at [Zapping](https://www.zapping.com)** · Santiago, Chile · EN / ES
+**Frontend Engineer at [Zapping](https://www.zapping.com)** · Santiago, Chile · EN / ES
  
 I build web, Smart TV and mobile products with **React, TypeScript and Vue**, with a soft spot for design systems, micro-frontends and the bridge between UX and engineering.
  
