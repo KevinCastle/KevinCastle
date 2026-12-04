@@ -1,15 +1,40 @@
-# 💫 About Me:
-👨‍💻 Front-end developer passionate about creating engaging web experiences.<br>⏳ With over 5 years of coding experience, I have dedicated the past 3 years to honing my skills as a professional front-end developer.<br>🚀 VueJS and React are my go-to frameworks, as they allow me to build dynamic and scalable web applications with ease.<br>💡 I love tackling programming challenges, from solving tricky UI/UX issues to making code more efficient for smoother user experiences.<br>🌍 Apart from coding, I have a deep passion for exploring technology, staying up-to-date with the latest trends, and constantly learning to improve my skills.<br>💻 When it comes to tools and technologies, I feel right at home with modern development tools like Git, npm, and Webpack. They help me collaborate effectively and streamline my workflows.<br>🎮 In my free time, you'll often find me immersed in the world of video games, especially as a Nintendo fan. I also enjoy engaging in board games and role-playing games like D&D.<br>🐱 I have a deep love for animals, and my lovely cat named "Trufa" brings me endless joy.
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kevcastles.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kevin-castillo11) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@kevcastles.dev) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/kevcastles) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/KevinCastle) 
-
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-
+# Hi, I'm Kevin 👋
+ 
+**Frontend Architect at [Zapping](https://www.zapping.com)** · Santiago, Chile · EN / ES
+ 
+I build web, Smart TV and mobile products with **React, TypeScript and Vue**, with a soft spot for design systems, micro-frontends and the bridge between UX and engineering.
+ 
+### What I'm working on
+ 
+- 🎨 **Design systems:** built Zapping's design system from scratch (Vue 3, TypeScript, Tailwind, Storybook). It ships as a versioned npm package used across every internal and customer-facing product, with docs built in Astro.
+- 🧩 **Micro-frontends:** led the migration from a monolithic MVC app to micro-frontend SPAs with independent repositories.
+- 📺 **Smart TV apps:** Tizen, webOS and Whale OS apps with Preact and TypeScript, tested with Vitest, Jest and Playwright.
+- ✉️ **Internal tools:** a WYSIWYG email builder (Next.js, React, Redux) that outputs HTML compatible with every major email client.
+Before Zapping I spent four years at **Modyo** building public sites for fintech and education clients, focused on SEO, Core Web Vitals and accessibility.
+ 
+### Tech stack
 ---
-[![](https://visitcount.itsvg.in/api?id=KevinCastle&icon=0&color=6)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Preact](https://img.shields.io/badge/Preact-673AB8?style=for-the-badge&logo=preact&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+ 
+### Find me
+---
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kevincastillo-dev)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/KevinCastle)
+ 
+<sub>Off the keyboard: Nintendo games, D&D and board games, and my cat Trufa 🐱</sub>
+ 
